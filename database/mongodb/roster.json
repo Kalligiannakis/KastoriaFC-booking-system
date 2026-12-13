@@ -1,0 +1,35 @@
+{
+  "coach": {
+    "name": "Giannis Katsaros",
+    "role": "Coach",
+    "nationality": "Greek",
+    "formation": "4-2-3-1"
+  },
+  "players": [
+    { "number": 1,  "name": "Georgios Siomos",    "position": "GK",  "age": 23 },
+    { "number": 99, "name": "Christos Kratsios",     "position": "GK",  "age": 30 },
+    { "number": 2,  "name": "Anastasios Lazaridis",   "position": "DEF", "age": 19 },
+    { "number": 3,  "name": "Spyros Karvelis",        "position": "DEF", "age": 20 },
+    { "number": 47,  "name": "Alexios Farsaliotis",   "position": "DEF", "age": 16 },
+    { "number": 21,  "name": "Paolo Ivani",     "position": "DEF", "age": 29 },
+    { "number": 44,  "name": "Kyriakos Savvopoulos",     "position": "DEF", "age": 25 },
+    { "number": 88,  "name": "Nikolaos Kyriakos", "position": "DEF", "age": 21 },
+    { "number": 30, "name": "Vangelis Toskos",       "position": "DEF", "age": 22 },
+    { "number": 5,  "name": "Apostolos Tsotsoulas",   "position": "DEF", "age": 17 },
+    { "number": 13,  "name": "Konstantinos Katsioulas",    "position": "DEF", "age": 23 },
+    { "number": 4, "name": "Achilleas Papachristou",       "position": "DEF", "age": 23 },
+    { "number": 6, "name": "Dimitrios Ioannidis",       "position": "MID", "age": 20 },
+    { "number": 12, "name": "Thomas Stamoulis",       "position": "MID", "age": 18 },
+    { "number": 8, "name": "Stelios Ioannidis",       "position": "MID", "age": 22 },
+    { "number": 18, "name": "Leonidas Arapoglou",       "position": "MID", "age": 20 },
+    { "number": 90, "name": "Georgios Pavlou",       "position": "MID", "age": 18 },
+    { "number": 19, "name": "Rei Pecani",       "position": "MID", "age": 24 },
+    { "number": 10, "name": "Konstantnios Galariotis",       "position": "MID", "age": 22 },
+    { "number": 7, "name": "Eleftherios Boletis",       "position": "FWD", "age": 19 },
+    { "number": 9, "name": "Christos Gatopoulos",       "position": "FWD", "age": 21 },
+    { "number": 11, "name": "Anastasios Afentoulidis",       "position": "FWD", "age": 20 },
+    { "number": 14, "name": "Pavlos Paterakis",       "position": "FWD", "age": 20 },
+    { "number": 77, "name": "Nikolaos Sachinidis",       "position": "FWD", "age": 18 }
+   
+  ]
+}

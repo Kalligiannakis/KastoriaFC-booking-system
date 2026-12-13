@@ -1,0 +1,21 @@
+/* NOTE (UI Team): Matchday Telemetry theme — χρώματα εμβλήματος Καστοριάς */
+:root {
+  --bg-page: #f2f4f7;
+  --bg-surface: #ffffff;
+  --bg-telemetry: #111318;
+  --bg-telemetry-soft: #1a1e26;
+
+  --brand-orange: #ea4300;
+  --brand-orange-hover: #ff5514;
+  --brand-yellow: #ffd000;
+  --brand-yellow-soft: #fff7cc;
+
+  --text-primary: #111318;
+  --text-muted: #5b6270;
+  --text-inverse: #f8fafc;
+
+  --border-subtle: #dce0e8;
+  --border-tech: #2a303c;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+}

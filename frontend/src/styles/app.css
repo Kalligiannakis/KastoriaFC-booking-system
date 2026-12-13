@@ -1,0 +1,390 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-page);
+  background-image: radial-gradient(#d5dae3 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.app-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px 18px 48px;
+}
+
+/* Header & Navigation */
+.topbar {
+  background: var(--bg-telemetry);
+  color: var(--text-inverse);
+  border-radius: var(--radius-md);
+  padding: 16px 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 3px solid var(--brand-orange);
+}
+
+.brand-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-box img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.brand-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-tag {
+  background: var(--brand-yellow);
+  color: #111318;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.nav-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-btn {
+  background: var(--bg-telemetry-soft);
+  color: #cbd5e1;
+  border: 1px solid var(--border-tech);
+  padding: 9px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.nav-btn:hover {
+  border-color: var(--brand-yellow);
+  color: #fff;
+}
+
+.nav-btn.active {
+  background: linear-gradient(135deg, var(--brand-orange), #ff6a00);
+  color: #fff;
+  border-color: var(--brand-yellow);
+}
+
+/* Telemetry Strip */
+.telemetry-strip {
+  margin-top: 18px;
+  background: var(--bg-telemetry);
+  color: var(--text-inverse);
+  border-radius: var(--radius-md);
+  padding: 14px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+  border-left: 4px solid var(--brand-yellow);
+}
+
+.stat-cell span {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #94a3b8;
+}
+
+.stat-cell strong {
+  font-size: 1.35rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--brand-yellow);
+}
+
+/* Cards & Ticket Rows */
+.panel {
+  margin-top: 18px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.section-heading {
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.season-box {
+  background: linear-gradient(90deg, #151821 0%, #221914 100%);
+  color: #fff;
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  border: 1px solid var(--brand-orange);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.match-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.match-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: #fff;
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+
+.match-card:hover {
+  border-color: var(--brand-orange);
+}
+
+/* Ημερομηνία & Ώρα ακριβώς πάνω από κάθε αγώνα */
+.match-date-bar {
+  background: #171a21;
+  color: var(--brand-yellow);
+  padding: 7px 16px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--brand-orange);
+}
+
+.traffic-pill {
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(234, 67, 0, 0.22);
+  color: #ffb088;
+  border: 1px solid rgba(234, 67, 0, 0.5);
+}
+
+.match-body {
+  padding: 16px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr auto;
+  align-items: center;
+  gap: 16px;
+}
+
+@media (max-width: 780px) {
+  .match-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+.teams-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.teams-row img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.vs-badge {
+  background: var(--brand-yellow-soft);
+  color: #7c2d12;
+  font-weight: 800;
+  font-size: 0.75rem;
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+.remaining-box {
+  font-variant-numeric: tabular-nums;
+}
+
+.remaining-count {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.progress-track {
+  width: 100%;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--brand-orange), var(--brand-yellow));
+}
+
+/* Stepper (- [ 1 ] +) & Buy CTA */
+.booking-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-sm);
+  background: #f8fafc;
+  overflow: hidden;
+}
+
+.stepper button {
+  width: 34px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: #111318;
+}
+
+.stepper button:hover {
+  background: var(--brand-yellow);
+}
+
+.stepper input {
+  width: 54px;
+  height: 36px;
+  border: none;
+  border-left: 1px solid #cbd5e1;
+  border-right: 1px solid #cbd5e1;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+  background: #fff;
+}
+
+.btn-buy {
+  background: var(--brand-orange);
+  color: #fff;
+  border: none;
+  height: 38px;
+  padding: 0 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.btn-buy:hover:not(:disabled) {
+  background: var(--brand-orange-hover);
+}
+
+.btn-buy:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-buy.season {
+  background: var(--brand-yellow);
+  color: #111318;
+}
+
+.toast {
+  margin-top: 14px;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.toast.ok {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #6ee7b7;
+}
+
+.toast.err {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+/* Roster & Club Grid */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+
+.roster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.player-card {
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--brand-orange);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  background: #fafafa;
+}
+
+.player-num {
+  font-weight: 800;
+  color: var(--brand-orange);
+  margin-right: 6px;
+}
+
+.map-frame {
+  width: 100%;
+  height: 270px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  margin-top: 10px;
+}
+
+/* Remove default spinner ( Chrome, Safari, Opera ) */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Remove deafault spinner Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}

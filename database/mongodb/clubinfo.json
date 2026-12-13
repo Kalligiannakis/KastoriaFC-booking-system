@@ -1,0 +1,16 @@
+{
+  "slug": "kastoria-fc",
+  "name": "Kastoria FC",
+  "founded": 1963,
+  "historicMilestone": 1980,
+  "nickname": "Οι Γουνάρηδες",
+  "colors": ["Πορτοκαλί", "Κίτρινο"],
+  "summary": "Η Καστοριά ιδρύθηκε το 1963 αποτελεί σύμβολο του επαρχιακού ελληνικού ποδοσφαίρου. Το 1980 έγραψε ιστορία κατακτώντας το Κύπελλο Ελλάδας – η πρώτη επαρχιακή ομάδα που σήκωσε το τρόπαιο. Η πρώτη της συμμετοχή στην Α' εθνική ήταν τη σεζόν 1974-75 και έως τώρα έχει καταγράψει 302 συμμετοχές.",
+  "stadium": {
+    "name": "Kastoria Municipal Stadium",
+    "address": "Καστοριάς 521 00",
+    "capacity": 8000,
+    "mapsShortUrl": "https://maps.app.goo.gl/inEeQG9x22MwHcsu8",
+    "mapsEmbedUrl": "https://www.google.com/maps?q=Δημοτικό+Στάδιο+Καστοριάς&output=embed"
+  }
+}
